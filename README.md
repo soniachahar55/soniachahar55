@@ -4,7 +4,7 @@
 - 🌱 I’m currently learning **MERN Stack**
 - 💻 Practicing **Data Structures & Algorithms**
 - 🚀 Interested in **Web Development & Backend**
-- 📫 How to reach me: **your-email@example.com**
+- 📫 How to reach me: **soniachahar62@gmail.com**
 
 
 ### 🚀 Languages and Tools
